@@ -1,0 +1,2 @@
+# khajamastan
+sem 1
